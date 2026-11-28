@@ -1,91 +1,91 @@
 {
  "ok": true,
  "source": "기상청 단기예보 · 초단기실황",
- "fetched_at": "2026-11-28 20:55",
- "date": "2026-11-28",
+ "fetched_at": "2026-11-29 05:13",
+ "date": "2026-11-29",
  "lat": 37.2411,
  "lon": 127.1776,
  "nx": 63,
  "ny": 120,
  "now": {
-  "time": "20:00",
-  "temp": 4.5,
+  "time": "04:00",
+  "temp": 0.5,
   "rain_mm": 0.0,
   "pty": 0,
-  "humidity": 51.0,
-  "wind": 3.0
+  "humidity": 53.0,
+  "wind": 1.8
  },
- "tmin": 3.0,
- "tmax": 9.0,
+ "tmin": -3.0,
+ "tmax": 8.0,
  "hours": {
   "3": {
-   "temp": 7.0,
-   "pop": 20.0,
+   "temp": -1.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "4": {
-   "temp": 6.0,
+   "temp": -1.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "5": {
-   "temp": 5.0,
+   "temp": -2.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "6": {
-   "temp": 5.0,
+   "temp": -2.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "7": {
-   "temp": 4.0,
+   "temp": -3.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "8": {
-   "temp": 4.0,
+   "temp": -2.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "9": {
-   "temp": 6.0,
+   "temp": 0.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "10": {
-   "temp": 7.0,
+   "temp": 2.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "11": {
-   "temp": 8.0,
-   "pop": 20.0,
+   "temp": 3.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "12": {
-   "temp": 8.0,
+   "temp": 5.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "13": {
-   "temp": 9.0,
-   "pop": 30.0,
+   "temp": 6.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "14": {
-   "temp": 8.0,
+   "temp": 7.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
@@ -103,32 +103,32 @@
    "snow_cm": 0.0
   },
   "17": {
-   "temp": 6.0,
-   "pop": 0.0,
-   "rain_mm": 0.0,
-   "snow_cm": 0.0
-  },
-  "18": {
    "temp": 5.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
+  "18": {
+   "temp": 3.0,
+   "pop": 0.0,
+   "rain_mm": 0.0,
+   "snow_cm": 0.0
+  },
   "19": {
-   "temp": 4.0,
+   "temp": 2.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "20": {
-   "temp": 3.0,
+   "temp": 2.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "21": {
    "temp": 2.0,
-   "pop": 20.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
@@ -139,7 +139,7 @@
    "snow_cm": 0.0
   },
   "23": {
-   "temp": 1.0,
+   "temp": 2.0,
    "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
