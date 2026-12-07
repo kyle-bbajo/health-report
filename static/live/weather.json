@@ -1,19 +1,19 @@
 {
  "ok": true,
  "source": "기상청 단기예보 · 초단기실황",
- "fetched_at": "2026-12-07 11:37",
+ "fetched_at": "2026-12-07 22:41",
  "date": "2026-12-07",
  "lat": 37.2411,
  "lon": 127.1776,
  "nx": 63,
  "ny": 120,
  "now": {
-  "time": "10:00",
-  "temp": 13.2,
-  "rain_mm": 0.0,
-  "pty": 0,
-  "humidity": 70.0,
-  "wind": 2.5
+  "time": "21:00",
+  "temp": 8.6,
+  "rain_mm": 2.0,
+  "pty": 1,
+  "humidity": 97.0,
+  "wind": 2.0
  },
  "tmin": 10.0,
  "tmax": 13.0,
@@ -79,51 +79,51 @@
    "snow_cm": 0.0
   },
   "13": {
-   "temp": 12.0,
-   "pop": 30.0,
-   "rain_mm": 0.0,
+   "temp": 13.0,
+   "pop": 60.0,
+   "rain_mm": 0.5,
    "snow_cm": 0.0
   },
   "14": {
-   "temp": 12.0,
-   "pop": 30.0,
-   "rain_mm": 0.0,
+   "temp": 13.0,
+   "pop": 60.0,
+   "rain_mm": 0.5,
    "snow_cm": 0.0
   },
   "15": {
-   "temp": 12.0,
+   "temp": 13.0,
    "pop": 60.0,
    "rain_mm": 0.5,
    "snow_cm": 0.0
   },
   "16": {
-   "temp": 12.0,
+   "temp": 13.0,
    "pop": 60.0,
-   "rain_mm": 1.0,
+   "rain_mm": 0.5,
    "snow_cm": 0.0
   },
   "17": {
-   "temp": 11.0,
+   "temp": 12.0,
    "pop": 60.0,
-   "rain_mm": 1.0,
+   "rain_mm": 0.5,
    "snow_cm": 0.0
   },
   "18": {
    "temp": 11.0,
    "pop": 60.0,
-   "rain_mm": 1.0,
+   "rain_mm": 0.5,
    "snow_cm": 0.0
   },
   "19": {
-   "temp": 10.0,
+   "temp": 11.0,
    "pop": 60.0,
-   "rain_mm": 1.0,
+   "rain_mm": 0.5,
    "snow_cm": 0.0
   },
   "20": {
-   "temp": 10.0,
+   "temp": 11.0,
    "pop": 60.0,
-   "rain_mm": 1.0,
+   "rain_mm": 0.5,
    "snow_cm": 0.0
   },
   "21": {
@@ -133,15 +133,15 @@
    "snow_cm": 0.0
   },
   "22": {
-   "temp": 10.0,
+   "temp": 9.0,
    "pop": 60.0,
    "rain_mm": 0.5,
    "snow_cm": 0.0
   },
   "23": {
-   "temp": 10.0,
-   "pop": 60.0,
-   "rain_mm": 0.5,
+   "temp": 9.0,
+   "pop": 30.0,
+   "rain_mm": 0.0,
    "snow_cm": 0.0
   }
  }
