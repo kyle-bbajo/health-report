@@ -1,146 +1,146 @@
 {
  "ok": true,
  "source": "기상청 단기예보 · 초단기실황",
- "fetched_at": "2026-12-20 22:28",
- "date": "2026-12-20",
+ "fetched_at": "2026-12-21 03:31",
+ "date": "2026-12-21",
  "lat": 37.2411,
  "lon": 127.1776,
  "nx": 63,
  "ny": 120,
  "now": {
-  "time": "21:00",
-  "temp": -2.5,
+  "time": "02:00",
+  "temp": -5.4,
   "rain_mm": 0.0,
   "pty": 0,
-  "humidity": 69.0,
-  "wind": 1.6
+  "humidity": 81.0,
+  "wind": 1.0
  },
  "tmin": -6.0,
  "tmax": 3.0,
  "hours": {
   "3": {
-   "temp": -5.0,
-   "pop": 30.0,
+   "temp": -4.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "4": {
-   "temp": -6.0,
-   "pop": 30.0,
+   "temp": -5.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "5": {
    "temp": -6.0,
-   "pop": 30.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "6": {
    "temp": -6.0,
-   "pop": 30.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "7": {
    "temp": -6.0,
-   "pop": 30.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "8": {
-   "temp": -6.0,
-   "pop": 30.0,
+   "temp": -5.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "9": {
-   "temp": -5.0,
-   "pop": 30.0,
+   "temp": -3.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "10": {
-   "temp": -3.0,
-   "pop": 30.0,
+   "temp": -1.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "11": {
-   "temp": -1.0,
-   "pop": 30.0,
+   "temp": 1.0,
+   "pop": 20.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "12": {
-   "temp": 1.0,
-   "pop": 30.0,
+   "temp": 2.0,
+   "pop": 20.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "13": {
-   "temp": 2.0,
-   "pop": 30.0,
+   "temp": 3.0,
+   "pop": 20.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "14": {
    "temp": 3.0,
-   "pop": 20.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "15": {
    "temp": 3.0,
-   "pop": 20.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "16": {
    "temp": 3.0,
-   "pop": 30.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "17": {
    "temp": 1.0,
-   "pop": 30.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "18": {
    "temp": 0.0,
-   "pop": 30.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "19": {
-   "temp": -1.0,
-   "pop": 30.0,
+   "temp": 0.0,
+   "pop": 0.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "20": {
-   "temp": -1.0,
-   "pop": 30.0,
+   "temp": 0.0,
+   "pop": 20.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "21": {
-   "temp": -2.0,
-   "pop": 0.0,
+   "temp": 0.0,
+   "pop": 20.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "22": {
-   "temp": -3.0,
-   "pop": 0.0,
+   "temp": 0.0,
+   "pop": 20.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "23": {
-   "temp": -3.0,
-   "pop": 0.0,
+   "temp": 0.0,
+   "pop": 20.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   }
