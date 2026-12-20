@@ -1,22 +1,22 @@
 {
  "ok": true,
  "source": "기상청 단기예보 · 초단기실황",
- "fetched_at": "2026-12-20 10:07",
+ "fetched_at": "2026-12-20 15:30",
  "date": "2026-12-20",
  "lat": 37.2411,
  "lon": 127.1776,
  "nx": 63,
  "ny": 120,
  "now": {
-  "time": "09:00",
-  "temp": -4.7,
+  "time": "14:00",
+  "temp": 3.4,
   "rain_mm": 0.0,
   "pty": 0,
-  "humidity": 62.0,
-  "wind": 0.6
+  "humidity": 38.0,
+  "wind": 1.0
  },
  "tmin": -6.0,
- "tmax": 4.0,
+ "tmax": 3.0,
  "hours": {
   "3": {
    "temp": -5.0,
@@ -55,19 +55,19 @@
    "snow_cm": 0.0
   },
   "9": {
-   "temp": -4.0,
+   "temp": -5.0,
    "pop": 30.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "10": {
-   "temp": -2.0,
+   "temp": -3.0,
    "pop": 30.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
   },
   "11": {
-   "temp": 0.0,
+   "temp": -1.0,
    "pop": 30.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
@@ -79,7 +79,7 @@
    "snow_cm": 0.0
   },
   "13": {
-   "temp": 3.0,
+   "temp": 2.0,
    "pop": 30.0,
    "rain_mm": 0.0,
    "snow_cm": 0.0
